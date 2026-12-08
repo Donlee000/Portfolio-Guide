@@ -1,4 +1,4 @@
-# 📊 Leon Bantune | Data Analytics Portfolio
+# 📊 Leon Kabange | Data Analytics Portfolio
 
 Welcome to my portfolio. I use SQL, Python and Power BI to turn datasets into clear analysis and interactive reports. My projects explore corporate expansion, UAE property investment and NBA player performance.
 
