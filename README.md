@@ -19,9 +19,9 @@ This page brings together my project repositories, analysis code and dashboards.
 
 | Project | Focus | Main Question |
 | --- | --- | --- |
-| [Mirath — Corporate Expansion Intelligence](https://github.com/Donlee000/mirath_east-africa_intel) | Economic, trade, company and infrastructure analysis | Where could expansion signals point to commercial and industrial property opportunities across East Africa? |
-| [Edge Realty — UAE Investment Strategy](https://github.com/Donlee000/edge-realty-investment-strategy) | Property scenarios and constrained portfolio allocation | How could an AED 250 million ceiling be allocated across residential or institutional candidates? |
-| [ScoutSync — NBA Player Impact](https://github.com/Donlee000/ScoutSync_NBA_Player_Impact) | Regular-season plus-minus and performance consistency | Which players recorded the strongest scoring margins during their minutes, and how consistent were those results? |
+| [🌍 Mirath — Corporate Expansion Intelligence](https://github.com/Donlee000/mirath_east-africa_intel) | Economic, trade, company and infrastructure analysis | Where could expansion signals point to commercial and industrial property opportunities across East Africa? |
+| [🏙️ Edge Realty — UAE Investment Strategy](https://github.com/Donlee000/edge-realty-investment-strategy) | Property scenarios and constrained portfolio allocation | How could an AED 250 million ceiling be allocated across residential or institutional candidates? |
+| [🏀 ScoutSync — NBA Player Impact](https://github.com/Donlee000/ScoutSync_NBA_Player_Impact) | Regular-season plus-minus and performance consistency | Which players recorded the strongest scoring margins during their minutes, and how consistent were those results? |
 
 ---
 
